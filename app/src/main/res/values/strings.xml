@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">CryptoCurrency</string>
+    <string name="quiz_title">Quiz2 - Parsing API Publik</string>
+    <string name="identitas">10122901 - Aip Ariyadi</string>
+    <string name="icon_crypto">Icon Crypto</string>
+    <string name="sample_name">Bitcoin</string>
+    <string name="sample_symbol">BTC</string>
+    <string name="sample_price">114,833</string>
+</resources>
